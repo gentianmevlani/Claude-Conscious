@@ -2,6 +2,8 @@
 
 **Local memory for Claude Code.**
 
+[![npm](https://img.shields.io/npm/v/claude-conscious.svg)](https://www.npmjs.com/package/claude-conscious) [![downloads](https://img.shields.io/npm/dw/claude-conscious.svg)](https://www.npmjs.com/package/claude-conscious) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 Claude Conscious ships `engram`, a CLI that learns from repeated detours in your Claude Code sessions. When a new task resembles past work, Engram suggests where to look first and lets you inspect the sessions behind the suggestion.
 
 [User guide](https://github.com/Ship-gate/Claude-Conscious/blob/main/docs/guide.md) · [Changelog](https://github.com/Ship-gate/Claude-Conscious/blob/main/CHANGELOG.md) · [npm](https://www.npmjs.com/package/claude-conscious)
@@ -9,21 +11,19 @@ Claude Conscious ships `engram`, a CLI that learns from repeated detours in your
 ## Try the demo
 
 ```sh
-npx --yes claude-conscious@next demo
+npx --yes claude-conscious demo
 ```
 
 Six synthetic sessions teach Engram which file to check for checkout rounding. The next checkout task gets a suggestion. An unrelated task gets zero matches. The demo generates its own sample history.
 
 ![Engram learns that checkout discount edits belong in src/cart/discounts.ts and returns zero matches for an unrelated task.](https://raw.githubusercontent.com/Ship-gate/Claude-Conscious/main/docs/assets/engram-demo.gif)
 
-The npm commands on this page use the `next` preview tag. Use the [source quick start](#run-from-source) if the tag is still pending.
-
 ## Quick start
 
 Use Node.js 20 or newer. Automatic recall uses Claude Code command hooks. [Node.js release schedule](https://nodejs.org/en/about/previous-releases) · [Claude Code hooks](https://code.claude.com/docs/en/hooks#exec-form-and-shell-form)
 
 ```sh
-npm install -g claude-conscious@next
+npm install -g claude-conscious
 cd /path/to/your/repo
 engram backtest --scan
 engram init --dry-run

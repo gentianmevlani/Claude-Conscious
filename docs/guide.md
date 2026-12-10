@@ -4,7 +4,7 @@ Engram learns project-specific strategies from Claude Code transcripts. This gui
 
 ## Set up a repository
 
-Install the CLI from the `next` preview tag or build it using the [source quick start](../README.md#run-from-source).
+Install the CLI with `npm install -g claude-conscious` or build it using the [source quick start](../README.md#run-from-source).
 
 ```sh
 cd /path/to/your/repo
